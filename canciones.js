@@ -2,7 +2,7 @@
 //  CANCIONES — Generado automáticamente desde la app.
 //  Este archivo es la "semilla" que reciben todos los que
 //  instalan la app desde tu enlace de Netlify.
-//  Generado: 27/11/2026, 3:14:04 p.m.
+//  Generado: 27/11/2026, 3:39:23 p.m.
 // ============================================================
 
 const CATEGORIAS = ["Entrada","Piedad","Aclamación del Evangelio","Ofertorio","Santo","Cordero de Dios","Cantos de Comunión","Cantos a la Virgen María","Evangelio - sin Aleluya","Vocacionales y Mision","Alabanzas","De Adoración","Fiestas/ Solemnidades","Temas Biblicos","Adviento","Cuaresma","Semana Santa","Pascua y Resurrección","Pentecostés","Cantos para Niños","Misa por los Difuntos","Evangelio - Aleluya"];
@@ -424,21 +424,6 @@ const CANCIONES = [
     "restriccion": "privada",
     "premium": false,
     "bloqueada": true,
-    "demo": false,
-    "ocultarYoutubeFreemium": false,
-    "pendienteAcordes": false
-  },
-  {
-    "id": "cuantas-veces-senor-yo-peque",
-    "titulo": "Cuantas veces, Señor, yo peque",
-    "autor": "Tradicional",
-    "categoria": "Piedad",
-    "tono": "Lam",
-    "letra": "# Estrofa 1\nCu[Lam]antas veces, Señor, yo peq[Mi7]ué\nCuantas veces, Señor, yo pe[Lam]qué!\n[La7]Mi J[Rem]esús, mi Jesú[Lam]s,\nyo te pid[Mi7]o mil veces perd[Lam]ón.\n\n# Estrofa 2\nTe he clavado, Señor, en la Cruz (2)\nMi Jesús, mi Jesús,\nte he clavado, Señor, en la Cruz.\n\n# Estrofa 3\nTe prometo Señor, ser mejor\nMi Jesús, mi Jesús, (2)\nte prometo Señor, ser mejor.",
-    "youtube": "",
-    "restriccion": "",
-    "premium": false,
-    "bloqueada": false,
     "demo": false,
     "ocultarYoutubeFreemium": false,
     "pendienteAcordes": false
@@ -2847,7 +2832,7 @@ const CANCIONES = [
     "id": "como-el-ciervo",
     "titulo": "Como el ciervo",
     "autor": "Alejandro Mejía",
-    "categoria": "De Adoración",
+    "categoria": "Entrada",
     "tono": "Re",
     "letra": "",
     "youtube": "",
@@ -2877,7 +2862,7 @@ const CANCIONES = [
     "id": "quiero-cantar-una-linda-cancion",
     "titulo": "Quiero cantar una linda canción",
     "autor": "Tradicional",
-    "categoria": "Cantos de Comunión",
+    "categoria": "Vocacionales y Mision",
     "tono": "Do",
     "letra": "[Do]Quiero cantar una [Lam]linda canción\na un [Fa]hombre que me [Sol]transformó.\n[Do]Quiero cantar una [Lam]linda canción\na [Fa]aquél que mi vida [Sol]cambió.\nEs mi [Do]amigo [Lam]Jesús, es mi [Fa]amigo [Sol]Jesús,\nÉl es [Do]Dios, Él es [Lam]Rey, es [Fa]amor y [Sol]verdad.\nsólo en [Do]Él encontré [Lam]esa [Fa]paz que [Sol]busqué.\nsólo en [Do]Él encontré [Lam]la [Fa][Sol][Do]felicidad.\n[Do]Amo al Señor, [Lam]amo a Jesús\ny a [Fa]Él sólo quiero [Sol]servir.\n[Do]Él es mi Dios, [Lam]mi Salvador,\npor [Fa]siempre lo [Sol]alabaré.",
     "youtube": "",
@@ -3159,36 +3144,6 @@ const CANCIONES = [
     "pendienteAcordes": false
   },
   {
-    "id": "perdon-senor-guabina",
-    "titulo": "Perdón Señor (guabina)",
-    "autor": "Anónimo",
-    "categoria": "Piedad",
-    "tono": "Rem",
-    "letra": "# Intro\nDm,A7,Dm,Gm,Dm,A7,Dm.\nperdon [La7]señor\nde tu pueblo te [Rem]piedad\n[Solm]perdon [Rem]señor\n[La7]enseñanos a [Rem]perdonar (BIS)\npor el pecado del [La7]mundo\npadre ten [Rem]piedad\npor [Solm]tanta [Rem]desigualdad\nen la [La7]reparticion del [Rem]pan\ny por nuestra [La7]indiferencia\npadre ten [Rem]piedad\n[Solm]ante el dolor del que [Rem]sufre\nsin [La7]amor techo ni [Rem]hogar\nperdon señor\nde tu pueblo ten piedad\nperdon señor\nenseñanos a perdonar  (BIS).",
-    "youtube": "",
-    "restriccion": "",
-    "premium": false,
-    "bloqueada": true,
-    "demo": false,
-    "ocultarYoutubeFreemium": false,
-    "pendienteAcordes": false
-  },
-  {
-    "id": "ten-piedad-soy-pecador",
-    "titulo": "Ten Piedad - Soy Pecador",
-    "autor": "Emmanuel",
-    "categoria": "Piedad",
-    "tono": "Lam",
-    "letra": "[Lam]Ten piedad [Rem]señor ten [Lam]piedad\nSoy pecador [Fa][Mi]ten [Lam]piedad\n[Lam]Ten piedad [Rem]señor ten [Lam]piedad\nSoy pecador [Fa][Mi]ten [Lam]piedad\nY de [Fa]mi Cristo apiadate\nContra [Sol]ti yo [Do][La7]peque\nY de [Fa]mi Cristo apiadate\nContra [Sol]ti yo [Do][La7]peque\n[Lam]Ten piedad [Rem]señor ten [Lam]piedad\nSoy pecador [Fa][Mi]ten [Lam]piedad\n[Lam]Ten piedad [Rem]señor ten [Lam]piedad\nSoy pecador [Fa][Mi]ten [Lam]piedad",
-    "youtube": "",
-    "restriccion": "",
-    "premium": false,
-    "bloqueada": false,
-    "demo": false,
-    "ocultarYoutubeFreemium": false,
-    "pendienteAcordes": false
-  },
-  {
     "id": "oh-senor-ten-piedad-2",
     "titulo": "Oh Señor, Ten Piedad",
     "autor": "Tradicional",
@@ -3429,21 +3384,6 @@ const CANCIONES = [
     "pendienteAcordes": false
   },
   {
-    "id": "santo-y-eterno",
-    "titulo": "Santo y Eterno",
-    "autor": "Música Católica",
-    "categoria": "Santo",
-    "tono": "Re",
-    "letra": "",
-    "youtube": "",
-    "restriccion": "privada",
-    "premium": false,
-    "bloqueada": false,
-    "demo": false,
-    "ocultarYoutubeFreemium": false,
-    "pendienteAcordes": false
-  },
-  {
     "id": "a-maria",
     "titulo": "A María",
     "autor": "Música Católica",
@@ -3477,7 +3417,7 @@ const CANCIONES = [
     "id": "amar-como-jesus-amo",
     "titulo": "Amar como Jesús amó",
     "autor": "",
-    "categoria": "Alabanzas",
+    "categoria": "Vocacionales y Mision",
     "tono": "Mi",
     "letra": "",
     "youtube": "",
@@ -3492,7 +3432,7 @@ const CANCIONES = [
     "id": "arriba-los-corazones",
     "titulo": "Arriba los corazones",
     "autor": "",
-    "categoria": "Ofertorio",
+    "categoria": "Entrada",
     "tono": "Re",
     "letra": "",
     "youtube": "",
@@ -3582,7 +3522,7 @@ const CANCIONES = [
     "id": "cristo-nuestro-hermano",
     "titulo": "Cristo nuestro hermano",
     "autor": "",
-    "categoria": "Entrada",
+    "categoria": "Aclamación del Evangelio",
     "tono": "Re",
     "letra": "",
     "youtube": "",
@@ -3612,7 +3552,7 @@ const CANCIONES = [
     "id": "vamos-todos-al-banquete",
     "titulo": "Vamos todos al banquete",
     "autor": "",
-    "categoria": "Cantos de Comunión",
+    "categoria": "Entrada",
     "tono": "Do",
     "letra": "",
     "youtube": "",
@@ -3642,7 +3582,7 @@ const CANCIONES = [
     "id": "escuchar-tu-palabra",
     "titulo": "Escuchar tu palabra",
     "autor": "",
-    "categoria": "Aclamación del Evangelio",
+    "categoria": "Evangelio - sin Aleluya",
     "tono": "Do",
     "letra": "",
     "youtube": "",
