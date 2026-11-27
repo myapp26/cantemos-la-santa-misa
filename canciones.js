@@ -2,7 +2,7 @@
 //  CANCIONES — Generado automáticamente desde la app.
 //  Este archivo es la "semilla" que reciben todos los que
 //  instalan la app desde tu enlace de Netlify.
-//  Generado: 18/11/2026, 1:16:15 p.m.
+//  Generado: 27/11/2026, 10:10:01 a.m.
 // ============================================================
 
 const CATEGORIAS = ["Entrada","Piedad","Aclamación del Evangelio","Ofertorio","Santo","Cordero de Dios","Cantos de Comunión","Cantos a la Virgen María","Evangelio - sin Aleluya","Vocacionales y Mision","Alabanzas","De Adoración","Fiestas/ Solemnidades","Temas Biblicos","Adviento","Cuaresma","Semana Santa","Pascua y Resurrección","Pentecostés","Cantos para Niños","Misa por los Difuntos","Evangelio - Aleluya"];
@@ -712,21 +712,6 @@ const CANCIONES = [
     "demo": false,
     "ocultarYoutubeFreemium": false,
     "pendienteAcordes": false
-  },
-  {
-    "id": "cordero-de-dios-leiva",
-    "titulo": "Cordero De Dios, Leiva",
-    "autor": "Leiva",
-    "categoria": "Cordero de Dios",
-    "tono": "Do",
-    "letra": "",
-    "youtube": "https://youtu.be/rKzFCiduK-c?si=AgjC0KX9D-98yzE8",
-    "restriccion": "",
-    "premium": false,
-    "bloqueada": false,
-    "demo": false,
-    "ocultarYoutubeFreemium": false,
-    "pendienteAcordes": true
   },
   {
     "id": "yo-tengo-un-amigo",
@@ -2844,47 +2829,17 @@ const CANCIONES = [
     "pendienteAcordes": false
   },
   {
-    "id": "cordero-de-dios",
-    "titulo": "Cordero de Dios",
-    "autor": "Cristóbal Fones",
-    "categoria": "Cordero de Dios",
-    "tono": "Sol",
-    "letra": "[Lam]Cordero de [Mim]Dios,\n[Re]tú, que quitas el [Do]pecado del [Sol]mundo,\n[Lam]ten piedad de [Si7]nosotros\n[Sol]Cordero de [Re]Dios,\n[Lam]tú, que quitas el [Mim]pecado del [Re]mundo,\n[Sol]ten piedad de [Re7]nosotros\n[Sol]Cordero de [Sim]Dios,\n[Lam7]tú, que quitas el [Mim]pecado del [Re]mundo,\n[Sol]danos la [Re]paz, [Do]danos la [Sol]paz",
-    "youtube": "",
-    "restriccion": "",
-    "premium": false,
-    "bloqueada": true,
-    "demo": false,
-    "ocultarYoutubeFreemium": false,
-    "pendienteAcordes": false
-  },
-  {
     "id": "cordero-de-dios-1",
     "titulo": "Cordero de Dios #1",
     "autor": "Francisco Palazón",
     "categoria": "Cordero de Dios",
     "tono": "Rem",
     "letra": "# Introducción\n[Rem][Do][Fa][La7][Rem][Solm][La7]\n[Rem]Cordero de Dios\nque [Do]quitas el [Fa]pecado del [La7]mundo\nten [Solm]piedad de [La7]nosotros\n[Rem]Cordero de Dios\nque [Solm]quitas el [La7]pecado del [Rem]mundo\nten [Lam]piedad de [Rem]nosotros\n[Fa]Cordero [Do]de [Fa]Dios\nque [Lam]quitas el [Sib]pecado del [Lasus4]mundo\n[Solm]dadnos la [Rem]paz, [Do]dadnos la [Rem]paz\n[Lam]Cordero [Mim]de Dios\nque [Lam]quitas el [Sol]pecado\ndel [Rem][Sol]mundo\n[Do]ten piedad de [Mi]nosotros\n[Lam]ten piedad\n[Lam]Cordero de [Mim]Dios\nque [Lam]quitas el [Sol]pecado\ndel [Rem][Sol]mundo\n[Do]ten piedad de [Mi]nosotros\n[Lam]ten piedad\n[Lam]Cordero de [Mim]Dios\nque [Lam]quitas el [Sol]pecado\ndel [Rem][Sol]mundo\n[Do]danos la [Fa]paz\n[Fam][Do]dánosla",
-    "youtube": "",
+    "youtube": "https://www.youtube.com/watch?v=QS-6lFwPlgk&t=76s",
     "restriccion": "",
     "premium": false,
     "bloqueada": true,
     "demo": false,
-    "ocultarYoutubeFreemium": false,
-    "pendienteAcordes": false
-  },
-  {
-    "id": "cordero-de-dios-cumbia",
-    "titulo": "Cordero de Dios (cumbia)",
-    "autor": "Tradicional",
-    "categoria": "Cordero de Dios",
-    "tono": "Mim",
-    "letra": "[Mim]\" Cordero de Dios que quitas\nEl [Si7]pecado de los [Mim]hombres \" (2)\n\" Ten [Re]piedad de [Do]nuestras [Si7]almas\nY alegra los [Mim]corazones\" (2).\n\" [Mim]Cordero de Dios que quitas\nEl [Si7]pecado de los [Mim]hombres \" (2).\n\" Ten [Re]piedad de [Do]nuestras [Si7]almas\nY concédenos la [Mim]paz \" (2)",
-    "youtube": "",
-    "restriccion": "",
-    "premium": false,
-    "bloqueada": false,
-    "demo": true,
     "ocultarYoutubeFreemium": false,
     "pendienteAcordes": false
   },
@@ -3424,21 +3379,6 @@ const CANCIONES = [
     "restriccion": "oculta",
     "premium": false,
     "bloqueada": true,
-    "demo": false,
-    "ocultarYoutubeFreemium": false,
-    "pendienteAcordes": false
-  },
-  {
-    "id": "senor-tu-eres-la-luz",
-    "titulo": "Señor, tu eres la luz",
-    "autor": "Música Católica",
-    "categoria": "Piedad",
-    "tono": "La",
-    "letra": "",
-    "youtube": "",
-    "restriccion": "privada",
-    "premium": false,
-    "bloqueada": false,
     "demo": false,
     "ocultarYoutubeFreemium": false,
     "pendienteAcordes": false
